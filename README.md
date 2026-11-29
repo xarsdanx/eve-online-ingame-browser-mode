@@ -13,3 +13,8 @@ Copy `evejs-igb/` into `<client directory>\mods\`, then launch EVE via your laun
 ## Кратко (RU)
 
 Скопируйте `evejs-igb/` в `<каталог клиента>\mods\`, запустите игру через лаунчер и откройте браузер из неокома. Стартовая страница — `%LOCALAPPDATA%\EveJS\Igb\start.html`. Надписи зависят от языка клиента (`EN`/`RU` и др.).
+## Download
+
+Ready-to-copy archive: [EveJS-Ingame-Browser-3724492.zip](https://github.com/xarsdanx/eve-online-ingame-browser-mode/releases/download/v3724492/EveJS-Ingame-Browser-3724492.zip)
+
+ZIP SHA-256: `D110F12D2C3510D06C19717E0BF0B4FB571EDAC9F75940EE8EB7052CE2A02558`
