@@ -21,7 +21,7 @@ README_RU.md, README_EN.md, SHA256SUMS.txt
 ## Installation
 
 1. Close the EVE client and the launcher completely.
-2. If there is no `mods` folder, create it in the client directory.
+2. If there is no `mods` folder, create it in the client directory. This is not a stock EVE folder; the EveJS launcher expects it.
 3. Copy the whole `evejs-igb` folder into `<client directory>\mods\`.
    Example: `E:\EVE Online - 3724492\mods\evejs-igb`.
 4. Make sure the folder contains `browser.py`, `Igb.exe`, the WebView2 DLLs and `res\ui\texture\WindowIcons\evejsBrowser.png`.

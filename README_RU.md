@@ -21,7 +21,7 @@ README_RU.md, README_EN.md, SHA256SUMS.txt
 ## Установка
 
 1. Полностью закройте клиент EVE и лаунчер.
-2. Если папки `mods` нет — создайте её в каталоге клиента.
+2. Если папки `mods` нет — создайте её в каталоге клиента. Это не стандартная папка EVE; она нужна EveJS-лаунчеру.
 3. Скопируйте папку `evejs-igb` **целиком** в `<каталог клиента>\mods\`.
    Пример: `E:\EVE Online - 3724492\mods\evejs-igb`.
 4. Убедитесь, что внутри папки есть `browser.py`, `Igb.exe`, DLL-файлы WebView2 и `res\ui\texture\WindowIcons\evejsBrowser.png`.
