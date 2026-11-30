@@ -4,6 +4,7 @@ In-game browser mod for EVE Online client **3724492 (V24.02)**, tested with EveJ
 
 - [English install guide](README_EN.md)
 - [Инструкция на русском](README_RU.md)
+- [Source code](SOURCE.md) / [Исходный код](SOURCE.md) — canonical source in `src/`
 - [SHA256SUMS.txt](SHA256SUMS.txt)
 
 ## Quick start (EN)
@@ -16,4 +17,6 @@ Create a `mods` folder in the client directory if it does not exist (this is not
 
 ## Download
 
-Ready-to-copy archive: [EveJS-Ingame-Browser-3724492.zip](https://github.com/xarsdanx/eve-online-ingame-browser-mode/releases/download/v3724492/EveJS-Ingame-Browser-3724492.zip). Verify it with `SHA256SUMS.txt` for the mod files; the ZIP hash is published in the GitHub release notes.
+Ready-to-copy archive (source + prebuilt host): [EveJS-Ingame-Browser-3724492.zip](https://github.com/xarsdanx/eve-online-ingame-browser-mode/releases/download/v3724492/EveJS-Ingame-Browser-3724492.zip). Verify it with `SHA256SUMS.txt` for the mod files; the ZIP hash is published in the GitHub release notes.
+
+Source only, no `exe`/`dll`: [EveJS-Ingame-Browser-3724492-source.zip](https://github.com/xarsdanx/eve-online-ingame-browser-mode/releases/download/v3724492/EveJS-Ingame-Browser-3724492-source.zip). The same source is browsable in [`src/`](src/) and downloadable as the repository `Code` archive. See [SOURCE.md](SOURCE.md).

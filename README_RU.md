@@ -18,6 +18,15 @@ evejs-igb/
 README_RU.md, README_EN.md, SHA256SUMS.txt
 ```
 
+## Исходный код
+
+Исходники лежат в [`src/`](src/) и в отдельном архиве
+[EveJS-Ingame-Browser-3724492-source.zip](https://github.com/xarsdanx/eve-online-ingame-browser-mode/releases/download/v3724492/EveJS-Ingame-Browser-3724492-source.zip).
+Внутри `browser.py`, `home.html`, `Start-Igb.bat`, иконка, инструкции и
+`SHA256SUMS-source.txt` — без `Igb.exe` и DLL. Подробности: [SOURCE.md](SOURCE.md).
+Папка `evejs-igb/` ниже — готовый к установке пакет: те же исходники плюс
+готовые бинарники хоста.
+
 ## Установка
 
 1. Полностью закройте клиент EVE и лаунчер.
